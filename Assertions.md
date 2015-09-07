@@ -26,7 +26,6 @@ assert.is.not.true()
 
 ## Assertions
 ### Assert a value
-
 Assertion | Expected value
 --- | ---
 `true` | `true`
@@ -36,8 +35,25 @@ Assertion | Expected value
 `nil` | `nil`
 
 ```lua
-near(expected, actual, tolerance)
+--- compare identity: `expected == actual`
+equal(expected, actual)
+equals(expected, actual)
+```
 
+#### tables/lists
+```lua
+--- deep compare table keys and values
+same(expected, actual)
+--- assert entries in lists to be unique
+unique(actual, deep)
+```
+
+#### numbers
+```lua
+near(expected, actual, tolerance)
+```
+#### strings
+```lua
 match(pattern, actual, [init, [plain]])
 matches(pattern, actual, [init, [plain]])
 ```
