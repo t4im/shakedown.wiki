@@ -58,6 +58,7 @@ match(pattern, actual, [init, [plain]])
 matches(pattern, actual, [init, [plain]])
 ```
 `pattern`, `init` are defined as with [string.match](http://www.lua.org/manual/5.1/manual.html#pdf-string.match). If `plain` is defined, [string.find](http://www.lua.org/manual/5.1/manual.html#pdf-string.find) is used instead.
+Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4.1)
 
 ### Assert a `type()`
 * `boolean`
@@ -80,3 +81,4 @@ matches_error(func, pattern, [init, [plain]])
 match_error(func, pattern, [init, [plain]])
 ```
 `pattern`, `init` are defined as with [string.match](http://www.lua.org/manual/5.1/manual.html#pdf-string.match). If `plain` is defined, [string.find](http://www.lua.org/manual/5.1/manual.html#pdf-string.find) is used instead.
+Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4.1)
