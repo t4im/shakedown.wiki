@@ -86,7 +86,7 @@ Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4
 ### Assert about metatables
 ```lua
 --- test if of same type() and having the same metatable
-is_same_class(expected, actual)
+same_class(expected, actual)
 ```
 
 ### Assert to be a specific class
