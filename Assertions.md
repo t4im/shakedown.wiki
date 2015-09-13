@@ -82,3 +82,12 @@ match_error(func, pattern, [init, [plain]])
 ```
 `pattern`, `init` are defined as with [string.match](http://www.lua.org/manual/5.1/manual.html#pdf-string.match). If `plain` is defined, [string.find](http://www.lua.org/manual/5.1/manual.html#pdf-string.find) is used instead.
 Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4.1).
+
+### Assert about metatables
+```lua
+--- test if of same type() and having the same metatable
+is_same_class(expected, actual)
+```
+
+### Assert to be a specific class
+* `itemstack`
