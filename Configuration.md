@@ -9,7 +9,5 @@ All settings need to be prefixed with "cubictest_" when set in minetest.conf.
 key | default | accepted values
 --- | --- | ---
 run_on_startup | false | boolean or pattern match
-report_chat | "simple" | [[report formats]]
-report_log | "simple" | [[report formats]]
-report_chat_verbosity | "warnings" | "warnings", "steps", "info"
-report_log_verbosity | "warnings" | "warnings", "steps", "info"
+
+* [[Test-Reporting#settings]]
