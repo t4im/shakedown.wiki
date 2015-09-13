@@ -89,5 +89,5 @@ Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4
 same_class(expected, actual)
 ```
 
-### Assert to be a specific class
+### Assert a specific class
 * `itemstack`
