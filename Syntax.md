@@ -7,7 +7,7 @@ their environment local `assert`/`assume`/`match` or their references in `cubict
 The statements are constructed by using one of these, a selection of optional modifiers for a natural description, optional negation modifiers, and the assertion statement itself.
 
 ```
-[assert|assume|match].[(is|are|was|has|does)(.|_)][(no|not)(.|_)]<assertion|assumption|match>
+[assert|assume|match].[(is|are|was|has|does)(.|_)][(no|not)(.|_)]<expectation>
 ```
 For example:
 ```lua
