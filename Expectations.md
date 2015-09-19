@@ -1,5 +1,9 @@
 # Assertions and Assumptions
 These follow the syntax described in [[Syntax]].
+
+Both Assertions and Assumptions declare expectations.
+A Failed Assumption however only causes a test to be skipped.
+
 ### Expect a value
 Assertion/Assumption | Expected value
 --- | ---
