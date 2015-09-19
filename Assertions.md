@@ -24,9 +24,9 @@ assert.is.NOT_True()
 assert.is.not.true()
 ```
 
-## Assertions
-### Assert a value
-Assertion | Expected value
+## Assertions and Assumptions
+### Expect a value
+Assertion/Assumption | Expected value
 --- | ---
 `true` | `true`
 `truthy` | not `false`, not `nil`
@@ -60,7 +60,7 @@ matches(pattern, actual, [init, [plain]])
 `pattern`, `init` are defined as with [string.match](http://www.lua.org/manual/5.1/manual.html#pdf-string.match). If `plain` is defined, [string.find](http://www.lua.org/manual/5.1/manual.html#pdf-string.find) is used instead.
 Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4.1).
 
-### Assert a `type()`
+### Expect a `type()`
 * `boolean`
 * `number`
 * `string`
@@ -70,7 +70,7 @@ Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4
 * `function`
 * `thread`
 
-### Assert an outcome to a function call
+### Expect an outcome to a function call
 ```lua
 error(func, [expected_error])
 errors(func, [expected_error])
@@ -83,16 +83,16 @@ match_error(func, pattern, [init, [plain]])
 `pattern`, `init` are defined as with [string.match](http://www.lua.org/manual/5.1/manual.html#pdf-string.match). If `plain` is defined, [string.find](http://www.lua.org/manual/5.1/manual.html#pdf-string.find) is used instead.
 Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4.1).
 
-### Assert about metatables
+### Expectations about metatables
 ```lua
 --- test if of same type() and having the same metatable
 same_class(expected, actual)
 ```
 
-### Assert a specific class
+### Expect a specific class
 * `itemstack`
 
-### Assert about Spies/Stubs/Mocks
+### Expectations about Spies/Stubs/Mocks
 ```lua
 called()
 called_at_least(count)
