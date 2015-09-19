@@ -1,5 +1,5 @@
 These follow the syntax described in [[Syntax]].
-### Expect a value
+### Match a value
 Matcher | Matches
 --- | ---
 `_` | anything
@@ -24,6 +24,9 @@ equals(value)
 same(table)
 --- match sets
 unique(deep)
+
+--- match subsets
+
 ```
 
 #### numbers
@@ -47,3 +50,10 @@ Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4
 * `userdata`
 * `function`
 * `thread`
+
+### Match a composite
+```lua
+none_of(matchers, ...)
+any_of(matchers, ...)
+all_of(matchers, ...)
+```
