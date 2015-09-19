@@ -26,7 +26,9 @@ same(table)
 unique(deep)
 
 --- match subsets
-
+is_subset_of(table)
+--- match values that are set to a key or any key of a table
+is_value_of(table, [key])
 ```
 
 #### numbers
@@ -56,4 +58,10 @@ Also see the chapter on [patterns](http://www.lua.org/manual/5.1/manual.html#5.4
 none_of(matchers, ...)
 any_of(matchers, ...)
 all_of(matchers, ...)
+```
+
+### Match an Item
+```lua
+--- match anything that is in creative inventory
+in_creative_inventory(itemdef_or_name)
 ```
