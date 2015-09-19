@@ -1,4 +1,5 @@
-## Assertions and Assumptions
+# Assertions and Assumptions
+These follow the syntax described in [[Syntax]].
 ### Expect a value
 Assertion/Assumption | Expected value
 --- | ---
@@ -78,4 +79,4 @@ called_less_than(count)
 called_with(expected, ...)
 returned_with(expected, ...)
 ```
-Expected parameters for `*_with` can be exact parameters or [[Matchers]]
+Expected parameters for `*_with` can be exact parameters or [[Matcher]]s
