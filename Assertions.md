@@ -91,3 +91,17 @@ same_class(expected, actual)
 
 ### Assert a specific class
 * `itemstack`
+
+### Assert about Spies/Stubs/Mocks
+```lua
+called()
+called_at_least(count)
+called_at_most(count)
+called_more_than(count)
+called_less_than(count)
+
+-- takes parameters or matchers
+called_with(expected, ...)
+returned_with(expected, ...)
+```
+Expected parameters for `*_with` can be exact parameters or [[Matchers]]
