@@ -1,29 +1,3 @@
-## Syntax
-Assertion statements are constructed by using the global or environment local `assert`, a selection of optional modifiers for a natural description, optional negation modifiers, and the assertion statement itself.
-```
-assert.[(is|are|was|has|does)(.|_)][(no|not)(.|_)]<assertion>
-```
-For example:
-```lua
-assert.equal()
-assert.is.equal()
-assert.are.equal()
-```
-
-Modifiers and assertion are case insensitive and can be chained using either `.` or `_`.
-
-This allows us using lua keywords like `true`, `false`, `nil` or `not` without causing syntax errors:
-
-```lua
-assert.is.Not.True()
-assert.is_not.True()
-assert.is_not_true()
-assert.is_not.True()
-assert.is.NOT_True()
--- avoid:
-assert.is.not.true()
-```
-
 ## Assertions and Assumptions
 ### Expect a value
 Assertion/Assumption | Expected value
